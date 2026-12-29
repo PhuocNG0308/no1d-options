@@ -1,0 +1,19 @@
+# Public repository: design documents only for now.
+# Everything is ignored except the entries allowed below.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+
+# Prototype rules, kept for when code is added during the build period
+node_modules/
+.deps/
+target/
+contracts/evm/artifacts/
+contracts/evm/cache/
+contracts/evm/typechain-types/
+relayer/dist/
+relayer/data/
+web/dist/
+.env
+*.log
